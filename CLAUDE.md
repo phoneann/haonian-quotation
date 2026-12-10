@@ -80,6 +80,7 @@
 - 2026-08-03 [Claude/手機] 討論跨工具（Claude/Codex/Gemini）同步記憶的機制，建立本日誌區塊 + AGENTS.md / GEMINI.md 指向檔
 - 2026-08-03 [Claude/手機] 主人分享Drive「呱呱的大腦」母體CLAUDE.md內容，確認這是更完整的桌機端多AI協作系統（獨立於這個repo），本repo尚未登記進母體路由表；補上「與母體的關係」說明段落，並把待辦改成請主人去母體路由表補登這個repo
 - 2026-08-03 [Claude/手機] 找到真正同步路徑：`~/guagua-brain`（每日回顧）本身就是獨立git repo並自動push GitHub，跟Drive大腦資料夾是兩回事；已用add_repo接進本session，直接寫回一筆今天的每日回顧，手機端第一次真正打通桌機記錄，並把這個捷徑記進CLAUDE.md
+- 2026-12-11 [Claude/雲端] 完成一份規劃文件（只規劃、未施工），詳細內容放私有 repo `guagua-brain` 的每日回顧，不寫在這個公開 repo
 
 ## 重要提醒（所有AI工具都要遵守，不只Claude）
 - 程式碼改完一定要 push 到 `main`，Streamlit Cloud 才會自動更新
